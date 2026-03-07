@@ -1,0 +1,385 @@
+2025-03-04 21:04:47,573 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:04:47,573 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:04:47,577 - INFO -  * Restarting with stat
+2025-03-04 21:04:52,251 - WARNING -  * Debugger is active!
+2025-03-04 21:04:52,257 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:05:28,656 - INFO - 127.0.0.1 - - [04/Mar/2025 21:05:28] "GET / HTTP/1.1" 200 -
+2025-03-04 21:05:28,927 - INFO - 127.0.0.1 - - [04/Mar/2025 21:05:28] "GET /static/js/main.js HTTP/1.1" 200 -
+2025-03-04 21:05:30,054 - INFO - 127.0.0.1 - - [04/Mar/2025 21:05:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-04 21:05:43,082 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 21:05:43,083 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 21:05:43,091 - INFO - 127.0.0.1 - - [04/Mar/2025 21:05:43] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 21:07:00,192 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:07:00,192 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:07:00,195 - INFO -  * Restarting with stat
+2025-03-04 21:07:05,692 - WARNING -  * Debugger is active!
+2025-03-04 21:07:05,698 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:12:14,563 - INFO - 127.0.0.1 - - [04/Mar/2025 21:12:14] "GET / HTTP/1.1" 200 -
+2025-03-04 21:12:14,686 - INFO - 127.0.0.1 - - [04/Mar/2025 21:12:14] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-04 21:12:23,844 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 21:12:23,845 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 21:12:23,856 - INFO - 127.0.0.1 - - [04/Mar/2025 21:12:23] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 21:13:40,301 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-04 21:13:41,025 - INFO -  * Restarting with stat
+2025-03-04 21:13:46,507 - WARNING -  * Debugger is active!
+2025-03-04 21:13:46,513 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:13:53,611 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-04 21:13:54,574 - INFO -  * Restarting with stat
+2025-03-04 21:20:03,037 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:20:03,037 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:20:03,039 - INFO -  * Restarting with stat
+2025-03-04 21:20:08,329 - WARNING -  * Debugger is active!
+2025-03-04 21:20:08,336 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:21:42,455 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-04 21:21:43,103 - INFO -  * Restarting with stat
+2025-03-04 21:22:25,714 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:22:25,714 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:22:25,718 - INFO -  * Restarting with stat
+2025-03-04 21:22:30,883 - WARNING -  * Debugger is active!
+2025-03-04 21:22:30,891 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:22:36,549 - INFO - 127.0.0.1 - - [04/Mar/2025 21:22:36] "GET / HTTP/1.1" 200 -
+2025-03-04 21:22:36,653 - INFO - 127.0.0.1 - - [04/Mar/2025 21:22:36] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-04 21:22:44,955 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 21:22:44,955 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 21:22:44,965 - INFO - 127.0.0.1 - - [04/Mar/2025 21:22:44] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 21:23:22,187 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:23:22,187 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:23:22,189 - INFO -  * Restarting with stat
+2025-03-04 21:23:27,282 - WARNING -  * Debugger is active!
+2025-03-04 21:23:27,288 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:23:32,868 - INFO - 127.0.0.1 - - [04/Mar/2025 21:23:32] "GET / HTTP/1.1" 200 -
+2025-03-04 21:23:32,947 - INFO - 127.0.0.1 - - [04/Mar/2025 21:23:32] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-04 21:23:41,033 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 21:23:41,033 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 21:23:41,045 - INFO - 127.0.0.1 - - [04/Mar/2025 21:23:41] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 21:24:47,612 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-04 21:24:48,327 - INFO -  * Restarting with stat
+2025-03-04 21:25:27,194 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:25:27,195 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:25:27,197 - INFO -  * Restarting with stat
+2025-03-04 21:25:32,097 - WARNING -  * Debugger is active!
+2025-03-04 21:25:32,102 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:25:33,562 - INFO - 127.0.0.1 - - [04/Mar/2025 21:25:33] "GET / HTTP/1.1" 200 -
+2025-03-04 21:25:33,645 - INFO - 127.0.0.1 - - [04/Mar/2025 21:25:33] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-04 21:25:40,197 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 21:25:40,198 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 21:25:40,210 - INFO - 127.0.0.1 - - [04/Mar/2025 21:25:40] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 21:26:05,016 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:26:05,016 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:26:05,019 - INFO -  * Restarting with stat
+2025-03-04 21:26:09,896 - WARNING -  * Debugger is active!
+2025-03-04 21:26:09,903 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:26:44,903 - INFO - 127.0.0.1 - - [04/Mar/2025 21:26:44] "GET / HTTP/1.1" 200 -
+2025-03-04 21:26:44,996 - INFO - 127.0.0.1 - - [04/Mar/2025 21:26:44] "GET /static/js/main.js HTTP/1.1" 200 -
+2025-03-04 21:26:51,830 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 21:26:51,830 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 21:26:51,842 - INFO - 127.0.0.1 - - [04/Mar/2025 21:26:51] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 21:27:31,600 - INFO -  * Detected change in 'C:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-04 21:27:32,300 - INFO -  * Restarting with stat
+2025-03-04 21:27:38,688 - WARNING -  * Debugger is active!
+2025-03-04 21:27:38,695 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:27:40,516 - INFO -  * Detected change in 'C:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-04 21:27:41,192 - INFO -  * Restarting with stat
+2025-03-04 21:27:46,945 - WARNING -  * Debugger is active!
+2025-03-04 21:27:46,952 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:27:56,973 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:27:56,973 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:27:56,976 - INFO -  * Restarting with stat
+2025-03-04 21:28:02,349 - WARNING -  * Debugger is active!
+2025-03-04 21:28:02,356 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:28:02,588 - INFO - 127.0.0.1 - - [04/Mar/2025 21:28:02] "GET / HTTP/1.1" 200 -
+2025-03-04 21:28:02,589 - INFO - 127.0.0.1 - - [04/Mar/2025 21:28:02] "GET / HTTP/1.1" 200 -
+2025-03-04 21:28:02,692 - INFO - 127.0.0.1 - - [04/Mar/2025 21:28:02] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-04 21:28:03,014 - INFO - 127.0.0.1 - - [04/Mar/2025 21:28:03] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-04 21:28:09,546 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 21:28:09,547 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 21:28:09,557 - INFO - 127.0.0.1 - - [04/Mar/2025 21:28:09] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 21:31:27,674 - INFO -  * Detected change in 'C:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-04 21:31:28,436 - INFO -  * Restarting with stat
+2025-03-04 21:31:33,904 - WARNING -  * Debugger is active!
+2025-03-04 21:31:33,911 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:31:47,048 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 21:31:47,048 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 21:31:47,050 - INFO -  * Restarting with stat
+2025-03-04 21:31:52,457 - WARNING -  * Debugger is active!
+2025-03-04 21:31:52,467 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 21:31:56,415 - INFO - 127.0.0.1 - - [04/Mar/2025 21:31:56] "GET / HTTP/1.1" 200 -
+2025-03-04 21:31:56,502 - INFO - 127.0.0.1 - - [04/Mar/2025 21:31:56] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-04 21:32:03,839 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 21:32:03,839 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 21:32:03,851 - INFO - 127.0.0.1 - - [04/Mar/2025 21:32:03] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 22:52:41,376 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-04 22:52:41,378 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-04 22:52:41,380 - INFO -  * Restarting with stat
+2025-03-04 22:52:46,197 - WARNING -  * Debugger is active!
+2025-03-04 22:52:46,206 - INFO -  * Debugger PIN: 434-769-619
+2025-03-04 22:52:49,889 - INFO - 127.0.0.1 - - [04/Mar/2025 22:52:49] "GET / HTTP/1.1" 200 -
+2025-03-04 22:52:49,969 - INFO - 127.0.0.1 - - [04/Mar/2025 22:52:49] "GET /static/js/main.js HTTP/1.1" 200 -
+2025-03-04 22:52:57,310 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 22:52:57,310 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 22:52:57,319 - INFO - 127.0.0.1 - - [04/Mar/2025 22:52:57] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 22:53:00,436 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 22:53:00,436 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 22:53:00,448 - INFO - 127.0.0.1 - - [04/Mar/2025 22:53:00] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 22:53:02,325 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 22:53:02,326 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 22:53:02,337 - INFO - 127.0.0.1 - - [04/Mar/2025 22:53:02] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-04 22:53:04,397 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-04 22:53:04,397 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-04 22:53:04,407 - INFO - 127.0.0.1 - - [04/Mar/2025 22:53:04] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-05 06:31:01,971 - INFO - 127.0.0.1 - - [05/Mar/2025 06:31:01] "GET / HTTP/1.1" 200 -
+2025-03-05 06:31:02,013 - INFO - 127.0.0.1 - - [05/Mar/2025 06:31:02] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-05 06:34:16,772 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-05 06:34:16,772 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-05 06:34:16,779 - INFO -  * Restarting with stat
+2025-03-05 06:34:27,230 - WARNING -  * Debugger is active!
+2025-03-05 06:34:27,250 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:34:27,787 - INFO - 127.0.0.1 - - [05/Mar/2025 06:34:27] "GET / HTTP/1.1" 200 -
+2025-03-05 06:34:27,981 - INFO - 127.0.0.1 - - [05/Mar/2025 06:34:27] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-05 06:34:36,987 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-05 06:34:36,987 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-05 06:34:37,003 - INFO - 127.0.0.1 - - [05/Mar/2025 06:34:37] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-05 06:39:34,115 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.8:5000
+2025-03-05 06:39:34,116 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-05 06:39:34,120 - INFO -  * Restarting with stat
+2025-03-05 06:39:47,544 - WARNING -  * Debugger is active!
+2025-03-05 06:39:47,562 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:39:48,117 - INFO - 127.0.0.1 - - [05/Mar/2025 06:39:48] "GET / HTTP/1.1" 200 -
+2025-03-05 06:39:48,251 - INFO - 127.0.0.1 - - [05/Mar/2025 06:39:48] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-05 06:39:58,936 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-05 06:39:58,936 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-05 06:39:58,958 - INFO - 127.0.0.1 - - [05/Mar/2025 06:39:58] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-05 06:41:45,131 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-05 06:41:46,672 - INFO -  * Restarting with stat
+2025-03-05 06:41:58,066 - WARNING -  * Debugger is active!
+2025-03-05 06:41:58,084 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:42:12,624 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-05 06:42:13,793 - INFO -  * Restarting with stat
+2025-03-05 06:42:27,621 - WARNING -  * Debugger is active!
+2025-03-05 06:42:27,667 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:43:49,066 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-05 06:43:50,022 - INFO -  * Restarting with stat
+2025-03-05 06:45:53,229 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.8:5000
+2025-03-05 06:45:53,229 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-05 06:45:53,234 - INFO -  * Restarting with stat
+2025-03-05 06:46:04,752 - WARNING -  * Debugger is active!
+2025-03-05 06:46:04,811 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:46:05,626 - INFO - 127.0.0.1 - - [05/Mar/2025 06:46:05] "GET / HTTP/1.1" 200 -
+2025-03-05 06:46:05,783 - INFO - 127.0.0.1 - - [05/Mar/2025 06:46:05] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-05 06:46:16,141 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-05 06:46:16,142 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-05 06:46:16,162 - INFO - 127.0.0.1 - - [05/Mar/2025 06:46:16] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-05 06:46:20,605 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-05 06:46:20,605 - ERROR - Error during upload: Object of type int64 is not JSON serializable
+2025-03-05 06:46:20,626 - INFO - 127.0.0.1 - - [05/Mar/2025 06:46:20] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-03-05 06:49:36,116 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-05 06:49:37,359 - INFO -  * Restarting with stat
+2025-03-05 06:49:49,052 - WARNING -  * Debugger is active!
+2025-03-05 06:49:49,076 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:52:20,641 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-05 06:52:21,872 - INFO -  * Restarting with stat
+2025-03-05 06:52:33,173 - WARNING -  * Debugger is active!
+2025-03-05 06:52:33,195 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:52:43,154 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-05 06:52:44,144 - INFO -  * Restarting with stat
+2025-03-05 06:52:55,579 - WARNING -  * Debugger is active!
+2025-03-05 06:52:55,592 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:54:12,954 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-05 06:54:13,882 - INFO -  * Restarting with stat
+2025-03-05 06:58:58,717 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.8:5000
+2025-03-05 06:58:58,717 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-05 06:58:58,720 - INFO -  * Restarting with stat
+2025-03-05 06:59:10,019 - WARNING -  * Debugger is active!
+2025-03-05 06:59:10,044 - INFO -  * Debugger PIN: 434-769-619
+2025-03-05 06:59:22,079 - INFO - 127.0.0.1 - - [05/Mar/2025 06:59:22] "GET / HTTP/1.1" 200 -
+2025-03-05 06:59:22,380 - INFO - 127.0.0.1 - - [05/Mar/2025 06:59:22] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-05 06:59:32,178 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-05 06:59:32,196 - INFO - 127.0.0.1 - - [05/Mar/2025 06:59:32] "POST /upload HTTP/1.1" 200 -
+2025-03-05 07:16:16,316 - INFO - Analysis completed successfully
+2025-03-05 07:16:16,341 - INFO - 127.0.0.1 - - [05/Mar/2025 07:16:16] "POST /analyze HTTP/1.1" 200 -
+2025-03-05 07:32:14,376 - INFO - 127.0.0.1 - - [05/Mar/2025 07:32:14] "GET /export-pdf HTTP/1.1" 200 -
+2025-03-08 22:51:50,275 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.8.145:5000
+2025-03-08 22:51:50,276 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-08 22:51:50,283 - INFO -  * Restarting with stat
+2025-03-08 22:52:00,744 - WARNING -  * Debugger is active!
+2025-03-08 22:52:00,784 - INFO -  * Debugger PIN: 434-769-619
+2025-03-08 22:52:01,487 - INFO - 127.0.0.1 - - [08/Mar/2025 22:52:01] "GET / HTTP/1.1" 200 -
+2025-03-08 22:52:01,679 - INFO - 127.0.0.1 - - [08/Mar/2025 22:52:01] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-08 22:52:01,874 - INFO - 127.0.0.1 - - [08/Mar/2025 22:52:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-08 22:52:18,244 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-08 22:52:18,266 - INFO - 127.0.0.1 - - [08/Mar/2025 22:52:18] "POST /upload HTTP/1.1" 200 -
+2025-03-08 23:06:26,637 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.8.145:5000
+2025-03-08 23:06:26,638 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-08 23:06:26,640 - INFO -  * Restarting with stat
+2025-03-08 23:06:39,091 - WARNING -  * Debugger is active!
+2025-03-08 23:06:39,130 - INFO -  * Debugger PIN: 434-769-619
+2025-03-08 23:06:39,792 - INFO - 127.0.0.1 - - [08/Mar/2025 23:06:39] "GET / HTTP/1.1" 200 -
+2025-03-08 23:06:40,219 - INFO - 127.0.0.1 - - [08/Mar/2025 23:06:40] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-08 23:06:40,466 - INFO - 127.0.0.1 - - [08/Mar/2025 23:06:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-08 23:06:52,981 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-08 23:06:52,998 - INFO - 127.0.0.1 - - [08/Mar/2025 23:06:52] "POST /upload HTTP/1.1" 200 -
+2025-03-08 23:34:13,363 - INFO - Analysis completed successfully
+2025-03-08 23:34:13,429 - INFO - 127.0.0.1 - - [08/Mar/2025 23:34:13] "POST /analyze HTTP/1.1" 200 -
+2025-03-25 15:42:05,463 - INFO -  * Restarting with stat
+2025-03-25 15:42:10,096 - WARNING -  * Debugger is active!
+2025-03-25 15:42:10,109 - INFO -  * Debugger PIN: 544-082-626
+2025-03-25 15:42:10,899 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 15:42:10,900 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 15:42:14,823 - INFO - 127.0.0.1 - - [25/Mar/2025 15:42:14] "GET / HTTP/1.1" 200 -
+2025-03-25 15:42:14,967 - INFO - 127.0.0.1 - - [25/Mar/2025 15:42:14] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-25 15:42:15,449 - INFO - 127.0.0.1 - - [25/Mar/2025 15:42:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-25 15:42:43,131 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-25 15:42:43,143 - INFO - 127.0.0.1 - - [25/Mar/2025 15:42:43] "POST /upload HTTP/1.1" 200 -
+2025-03-25 15:59:08,940 - INFO - Analysis completed successfully
+2025-03-25 15:59:08,970 - INFO - 127.0.0.1 - - [25/Mar/2025 15:59:08] "POST /analyze HTTP/1.1" 200 -
+2025-03-25 15:59:23,190 - INFO - 127.0.0.1 - - [25/Mar/2025 15:59:23] "GET /export-pdf HTTP/1.1" 200 -
+2025-03-25 15:59:38,275 - INFO - 127.0.0.1 - - [25/Mar/2025 15:59:38] "GET /export-csv HTTP/1.1" 200 -
+2025-03-25 16:01:15,702 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-25 16:01:17,023 - INFO -  * Restarting with stat
+2025-03-25 16:01:22,491 - WARNING -  * Debugger is active!
+2025-03-25 16:01:22,504 - INFO -  * Debugger PIN: 544-082-626
+2025-03-25 16:01:23,274 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 16:01:23,275 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 16:01:27,650 - INFO -  * Detected change in 'c:\\Users\\moham\\Desktop\\nids\\app.py', reloading
+2025-03-25 16:01:28,445 - INFO -  * Restarting with stat
+2025-03-25 16:01:34,195 - WARNING -  * Debugger is active!
+2025-03-25 16:01:34,206 - INFO -  * Debugger PIN: 544-082-626
+2025-03-25 16:01:34,901 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 16:01:34,902 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 16:02:54,502 - INFO -  * Restarting with stat
+2025-03-25 16:02:59,260 - WARNING -  * Debugger is active!
+2025-03-25 16:02:59,271 - INFO -  * Debugger PIN: 544-082-626
+2025-03-25 16:02:59,935 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 16:02:59,935 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 16:03:04,045 - INFO - 127.0.0.1 - - [25/Mar/2025 16:03:04] "GET / HTTP/1.1" 200 -
+2025-03-25 16:03:04,165 - INFO - 127.0.0.1 - - [25/Mar/2025 16:03:04] "GET /static/js/main.js HTTP/1.1" 200 -
+2025-03-25 16:03:21,749 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-25 16:03:21,759 - INFO - 127.0.0.1 - - [25/Mar/2025 16:03:21] "POST /upload HTTP/1.1" 200 -
+2025-03-25 16:21:11,748 - INFO - Analysis completed successfully
+2025-03-25 16:21:11,778 - INFO - 127.0.0.1 - - [25/Mar/2025 16:21:11] "POST /analyze HTTP/1.1" 200 -
+2025-03-25 16:36:57,455 - INFO -  * Restarting with stat
+2025-03-25 16:37:02,670 - WARNING -  * Debugger is active!
+2025-03-25 16:37:02,683 - INFO -  * Debugger PIN: 544-082-626
+2025-03-25 16:37:03,588 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 16:37:03,589 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 16:37:05,760 - INFO - 127.0.0.1 - - [25/Mar/2025 16:37:05] "GET / HTTP/1.1" 200 -
+2025-03-25 16:37:05,876 - INFO - 127.0.0.1 - - [25/Mar/2025 16:37:05] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-25 16:37:17,750 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-25 16:37:17,760 - INFO - 127.0.0.1 - - [25/Mar/2025 16:37:17] "POST /upload HTTP/1.1" 200 -
+2025-03-25 16:53:57,045 - INFO - Analysis completed successfully
+2025-03-25 16:53:57,069 - INFO - 127.0.0.1 - - [25/Mar/2025 16:53:57] "POST /analyze HTTP/1.1" 200 -
+2025-03-25 21:01:37,041 - INFO -  * Restarting with stat
+2025-03-25 21:01:41,031 - WARNING -  * Debugger is active!
+2025-03-25 21:01:41,038 - INFO -  * Debugger PIN: 894-786-342
+2025-03-25 21:01:41,588 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 21:01:41,588 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 21:01:49,069 - INFO - 127.0.0.1 - - [25/Mar/2025 21:01:49] "GET / HTTP/1.1" 200 -
+2025-03-25 21:01:49,189 - INFO - 127.0.0.1 - - [25/Mar/2025 21:01:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-25 21:01:49,342 - INFO - 127.0.0.1 - - [25/Mar/2025 21:01:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-25 21:01:58,612 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2025-03-25 21:01:58,623 - INFO - 127.0.0.1 - - [25/Mar/2025 21:01:58] "POST /upload HTTP/1.1" 200 -
+2025-03-25 21:20:32,781 - INFO - Analysis completed successfully
+2025-03-25 21:20:32,816 - INFO - 127.0.0.1 - - [25/Mar/2025 21:20:32] "POST /analyze HTTP/1.1" 200 -
+2025-03-25 22:14:32,152 - INFO -  * Restarting with stat
+2025-03-25 22:14:37,255 - WARNING -  * Debugger is active!
+2025-03-25 22:14:37,255 - INFO -  * Debugger PIN: 894-786-342
+2025-03-25 22:14:37,905 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 22:14:37,905 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 22:14:46,447 - INFO - 127.0.0.1 - - [25/Mar/2025 22:14:46] "GET / HTTP/1.1" 200 -
+2025-03-25 22:14:46,570 - INFO - 127.0.0.1 - - [25/Mar/2025 22:14:46] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-25 22:16:05,174 - INFO -  * Restarting with stat
+2025-03-25 22:16:09,655 - WARNING -  * Debugger is active!
+2025-03-25 22:16:09,663 - INFO -  * Debugger PIN: 894-786-342
+2025-03-25 22:16:10,218 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 22:16:10,218 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 22:16:14,389 - INFO - 127.0.0.1 - - [25/Mar/2025 22:16:14] "GET / HTTP/1.1" 200 -
+2025-03-25 22:16:14,499 - INFO - 127.0.0.1 - - [25/Mar/2025 22:16:14] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-25 22:16:14,647 - INFO - 127.0.0.1 - - [25/Mar/2025 22:16:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-25 22:24:06,662 - INFO -  * Restarting with stat
+2025-03-25 22:24:11,421 - WARNING -  * Debugger is active!
+2025-03-25 22:24:11,430 - INFO -  * Debugger PIN: 894-786-342
+2025-03-25 22:24:12,011 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-03-25 22:24:12,011 - INFO -  * Running on http://192.168.1.8:5000/ (Press CTRL+C to quit)
+2025-03-25 22:24:12,122 - INFO - 127.0.0.1 - - [25/Mar/2025 22:24:12] "GET / HTTP/1.1" 200 -
+2025-03-25 22:24:12,222 - INFO - 127.0.0.1 - - [25/Mar/2025 22:24:12] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-03-25 22:24:12,378 - INFO - 127.0.0.1 - - [25/Mar/2025 22:24:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-25 22:24:24,396 - INFO - Dataset uploaded successfully: datasetwithoutexploit_-_Copie.csv
+2025-03-25 22:24:24,396 - INFO - 127.0.0.1 - - [25/Mar/2025 22:24:24] "POST /upload HTTP/1.1" 200 -
+2025-03-25 22:24:34,269 - INFO - Analysis completed successfully
+2025-03-25 22:24:34,270 - INFO - 127.0.0.1 - - [25/Mar/2025 22:24:34] "POST /analyze HTTP/1.1" 200 -
+2026-03-07 18:20:52,339 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.8:5000
+2026-03-07 18:20:52,340 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-07 18:20:52,342 - INFO -  * Restarting with stat
+2026-03-07 18:20:57,475 - WARNING -  * Debugger is active!
+2026-03-07 18:20:57,484 - INFO -  * Debugger PIN: 313-058-973
+2026-03-07 18:21:36,688 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.8:5000
+2026-03-07 18:21:36,688 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-07 18:21:36,689 - INFO -  * Restarting with stat
+2026-03-07 18:21:41,895 - WARNING -  * Debugger is active!
+2026-03-07 18:21:41,899 - INFO -  * Debugger PIN: 313-058-973
+2026-03-07 18:21:57,284 - INFO - 127.0.0.1 - - [07/Mar/2026 18:21:57] "GET / HTTP/1.1" 200 -
+2026-03-07 18:21:57,419 - INFO - 127.0.0.1 - - [07/Mar/2026 18:21:57] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-03-07 18:21:57,959 - INFO - 127.0.0.1 - - [07/Mar/2026 18:21:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-07 18:22:22,754 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2026-03-07 18:22:22,754 - INFO - 127.0.0.1 - - [07/Mar/2026 18:22:22] "POST /upload HTTP/1.1" 200 -
+2026-03-07 18:22:25,902 - ERROR - Error during analysis: The target 'y' needs to have more than 1 class. Got 1 class instead
+2026-03-07 18:22:25,902 - INFO - 127.0.0.1 - - [07/Mar/2026 18:22:25] "[35m[1mPOST /analyze HTTP/1.1[0m" 500 -
+2026-03-07 18:22:46,658 - INFO - Dataset uploaded successfully: datasetwithoutexploit.csv
+2026-03-07 18:22:46,658 - INFO - 127.0.0.1 - - [07/Mar/2026 18:22:46] "POST /upload HTTP/1.1" 200 -
+2026-03-07 18:22:48,309 - ERROR - Error during analysis: The target 'y' needs to have more than 1 class. Got 1 class instead
+2026-03-07 18:22:48,309 - INFO - 127.0.0.1 - - [07/Mar/2026 18:22:48] "[35m[1mPOST /analyze HTTP/1.1[0m" 500 -
+2026-03-07 18:22:54,027 - INFO - Dataset uploaded successfully: datasetwithoutexploit_-_Copie.csv
+2026-03-07 18:22:54,027 - INFO - 127.0.0.1 - - [07/Mar/2026 18:22:54] "POST /upload HTTP/1.1" 200 -
+2026-03-07 18:22:54,836 - INFO - Dataset uploaded successfully: datasetwithoutexploit_-_Copie.csv
+2026-03-07 18:22:54,836 - INFO - 127.0.0.1 - - [07/Mar/2026 18:22:54] "POST /upload HTTP/1.1" 200 -
+2026-03-07 18:23:06,409 - INFO - Analysis completed successfully
+2026-03-07 18:23:06,412 - INFO - 127.0.0.1 - - [07/Mar/2026 18:23:06] "POST /analyze HTTP/1.1" 200 -
+2026-03-07 18:24:01,045 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.8:5000
+2026-03-07 18:24:01,045 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-07 18:24:01,046 - INFO -  * Restarting with stat
+2026-03-07 18:24:06,635 - WARNING -  * Debugger is active!
+2026-03-07 18:24:06,640 - INFO -  * Debugger PIN: 313-058-973
