@@ -28,7 +28,7 @@ A demo web-based machine learning system for detecting network attacks using LST
 
 ```bash
 # Install dependencies
-pip install flask flask-cors torch pandas numpy scikit-learn matplotlib seaborn imbalanced-learn
+pip install -r requirements.txt
 
 # Run the application
 python app.py
