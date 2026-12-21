@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Donnees importees et exports generes
+uploads/*
+!uploads/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
