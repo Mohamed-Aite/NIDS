@@ -263,6 +263,10 @@ def clean_dataset(df):
     valid = np.isfinite(X.to_numpy(dtype=float)).all(axis=1)
     X, y = X[valid], y[valid]
 
+    # The same flow must not end up in both the training and the test set
+    unique = ~X.assign(Attack=y).duplicated()
+    X, y = X[unique], y[unique]
+
     counts = y.value_counts()
     skipped = sorted(counts[counts < Config.MIN_CLASS_SAMPLES].index)
     keep = ~y.isin(skipped)

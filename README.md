@@ -2,6 +2,8 @@
 
 A demo web-based machine learning system for detecting network attacks using LSTM neural networks.
 
+![Upload page with the dataset summary](docs/upload.png)
+
 ## Features
 
 - Upload network traffic datasets (CSV format)
@@ -44,6 +46,44 @@ The server only listens on the local machine, with debug mode off. For developme
 - `NIDS_HOST=0.0.0.0` makes the app reachable from other machines. There is no authentication.
 
 
+To try it, upload `data/nf_flows.csv` and click **Analyze Dataset**. Training on the full file takes a few minutes on a CPU.
+
+## Results
+
+Test set of 15,822 flows from `data/nf_flows.csv`:
+
+![Accuracy 96.24%, macro F1 95.19%, 13 classes, 15,822 test flows](docs/metrics.png)
+
+| Class | Precision | Recall | F1 |
+|---|---|---|---|
+| BACKDOOR | 84.1% | 97.7% | 90.4% |
+| BENIGN | 100.0% | 99.6% | 99.8% |
+| BOT | 100.0% | 100.0% | 100.0% |
+| BRUTEFORCE | 98.8% | 100.0% | 99.4% |
+| DDOS | 99.8% | 99.8% | 99.8% |
+| DOS | 100.0% | 100.0% | 100.0% |
+| MITM | 54.5% | 97.2% | 69.9% |
+| RANSOMWARE | 97.0% | 99.8% | 98.4% |
+| RECON | 99.8% | 99.0% | 99.4% |
+| SCANNING | 96.5% | 99.0% | 97.7% |
+| SHELLCODE | 94.6% | 98.6% | 96.6% |
+| THEFT | 97.9% | 99.6% | 98.7% |
+| Web attack | 98.3% | 78.8% | 87.4% |
+
+![Confusion matrix](docs/confusion-matrix.png)
+
+- 0.4% of benign flows are flagged as attacks, and fewer than 0.1% of attacks are classified as benign.
+- The main weakness is the `Web attack` class: 394 of its 2,440 test flows are predicted as `MITM`, which brings `MITM` precision down to 54.5%.
+- These scores come from a single split of one dataset. They don't show how the model would perform on another network.
+
+## Dataset
+
+`data/nf_flows.csv` contains 81,951 flows: 41,002 benign and 40,949 from 17 attack labels, grouped into 12 attack classes. Its features and labels match NF-UQ-NIDS-v2, one of the [NetFlow datasets of the University of Queensland](https://staff.itee.uq.edu.au/marius/NIDS_datasets/):
+
+> M. Sarhan, S. Layeghy, M. Portmann, "Towards a Standard Feature Set for Network Intrusion Detection System Datasets", Mobile Networks and Applications, 2022. https://doi.org/10.1007/s11036-021-01843-0
+
+It is included for academic use only. See the dataset page for its terms.
+
 ## Dataset Format
 
 CSV file with 41 network features including:
@@ -70,7 +110,7 @@ Network traffic data in CSV format with the following features:
 
 ## Evaluation
 
-1. The dataset is split into 60% train, 20% validation and 20% test, stratified by class.
+1. Duplicate flows are removed, then the dataset is split into 60% train, 20% validation and 20% test, stratified by class.
 2. The scaler, SMOTE and PCA are fitted on the training set only. Validation and test sets contain only real flows, with the real class distribution.
 3. The best epoch is chosen on the validation loss.
 4. Metrics are computed once, on the test set.
@@ -86,6 +126,8 @@ nids/
 ├── app.py              # Main Flask app & ML pipeline
 ├── templates/          # HTML interface
 ├── static/js/          # JavaScript frontend
+├── data/               # Dataset used for the results
+├── docs/               # Screenshots
 ├── uploads/            # Dataset storage
 ├── models/             # Trained models
 ├── exports/            # Generated exports
