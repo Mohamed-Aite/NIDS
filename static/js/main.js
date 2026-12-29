@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         try {
             showLoading();
-            const response = await fetch('http://localhost:5000/upload', {
+            const response = await fetch('/upload', {
                 method: 'POST',
                 body: formData
             });
@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', function() {
             showLoading();
             updateProgress('Preprocessing dataset...', 20);
 
-            const response = await fetch('http://localhost:5000/analyze', {
+            const response = await fetch('/analyze', {
                 method: 'POST'
             });
 
@@ -77,6 +77,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 });
+
+// Labels come from the uploaded CSV, so escape them before using innerHTML
+function escapeHtml(value) {
+    const div = document.createElement('div');
+    div.textContent = value;
+    return div.innerHTML;
+}
 
 function showLoading() {
     document.getElementById('loading-overlay').style.display = 'flex';
@@ -106,7 +113,7 @@ function displayUploadSummary(summary) {
             <p><strong>Attack Distribution:</strong></p>
             <ul>
                 ${Object.entries(summary.attack_counts)
-                    .map(([attack, count]) => `<li>${attack}: ${count.toLocaleString()}</li>`)
+                    .map(([attack, count]) => `<li>${escapeHtml(attack)}: ${count.toLocaleString()}</li>`)
                     .join('')}
             </ul>
         </div>
@@ -121,10 +128,16 @@ function displayResults(results) {
     // Display metrics
     document.getElementById('accuracy-value').textContent = 
         `${(results.accuracy * 100).toFixed(2)}%`;
+    document.getElementById('macro-f1-value').textContent = 
+        `${(results.macro_f1 * 100).toFixed(2)}%`;
     document.getElementById('attack-types-value').textContent = 
         results.attack_types;
     document.getElementById('total-traffic-value').textContent = 
         results.total_traffic.toLocaleString();
+
+    const skipped = document.getElementById('skipped-classes');
+    skipped.textContent = `Not evaluated (too few rows): ${results.skipped_classes.join(', ')}`;
+    skipped.style.display = results.skipped_classes.length ? 'block' : 'none';
 
     // Display visualizations
     document.getElementById('class-distribution').innerHTML = 
@@ -139,7 +152,7 @@ function displayResults(results) {
     metricsTableBody.innerHTML = Object.entries(results.metrics)
         .map(([attackType, metrics]) => `
             <tr>
-                <td>${attackType}</td>
+                <td>${escapeHtml(attackType)}</td>
                 <td>${(metrics.precision * 100).toFixed(2)}%</td>
                 <td>${(metrics.recall * 100).toFixed(2)}%</td>
                 <td>${(metrics.f1_score * 100).toFixed(2)}%</td>
